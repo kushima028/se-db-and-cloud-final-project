@@ -1,0 +1,6 @@
+*.log
+venv/
+
+.ipynb_checkpoints/
+
+fish_test.csv
