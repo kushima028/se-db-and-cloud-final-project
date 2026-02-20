@@ -2,6 +2,8 @@
 
 A modular **ETL (Extract, Transform, Load) data pipeline** built in Python that processes fish market datasets stored in AWS S3.  
 The pipeline extracts multiple CSV files, performs aggregation using pandas, and uploads the transformed dataset back to S3.
+A separate notebook was used to experiment
+with data transformations before implementing the final ETL pipeline.
 
 ---
 
